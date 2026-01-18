@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gfxowotr.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      background: #020617;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      color: #38bdf8;
+      font-size: 32px;
+    }
+    header p { opacity: 0.9; }
+    .container {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .shop {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.45);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #38bdf8;
+      font-size: 22px;
+    }
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 14px 0;
+      color: #a5f3fc;
+    }
+    ul { padding-left: 18px; line-height: 1.6; }
+    .btn {
+      text-align: center;
+      padding: 14px;
+      background: #38bdf8;
+      color: #020617;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.2s;
+      margin-top: 10px;
+    }
+    .btn:hover { background: #0ea5e9; }
+    .info {
+      margin-top: 40px;
+      background: #020617;
+      border-radius: 14px;
+      padding: 24px;
+      font-size: 15px;
+      line-height: 1.7;
+      opacity: 0.95;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>gfxowotr.com</h1>
+  <p>Özel Discord GFX tasarımları • Ödeme: OwO Botu Cowoncy</p>
+</header>
+
+<div class="container">
+  <div class="shop">
+    <div class="card">
+      <h3>Özel GFX</h3>
+      <ul>
+        <li>Profil / Banner / Logo</li>
+        <li>İstediğin renk & stil</li>
+        <li>Yüksek kalite</li>
+        <li>Discord için özel</li>
+      </ul>
+      <div class="price">1.000.000 Cowoncy</div>
+      <a class="btn" href="https://discord.gg/m6K2nznh" target="_blank">Discord’dan Sipariş Ver</a>
+    </div>
+  </div>
+
+  <div class="info">
+    <strong>Nasıl Satın Alınır?</strong><br><br>
+    1️⃣ Discord sunucumuza katıl<br>
+    2️⃣ Ticket aç veya DM at<br>
+    3️⃣ Ödeme OwO Botu üzerinden yapılır<br>
+    4️⃣ Tasarım isteğin alındıktan sonra GFX teslim edilir<br><br>
+    <strong>Not:</strong> Bu shop sadece Discord içi sanal para (OwO Cowoncy) kullanır. Gerçek para alınmaz.
+  </div>
+</div>
+
+<footer>© 2026 gfxowotr.com • Discord Sunucusu</footer>
+</body>
+</html>
